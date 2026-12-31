@@ -1,0 +1,8 @@
+{
+  "entity.brene_module.brene": "Brene",
+  "block.brene_module.brene_chest": "Brene's Chest",
+  "container.brene_module.brene_chest": "Brene's Chest",
+  "item.brene_module.brene_spawn_egg": "Brene Spawn Egg",
+  "message.brene_module.no_chest_nearby": "No available Brene's Chest found nearby.",
+  "message.brene_module.linked": "Brene linked to chest at (%s, %s, %s)."
+}
