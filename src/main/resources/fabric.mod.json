@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "brene_module",
+  "version": "${version}",
+  "name": "Brene Module",
+  "description": "Módulo independente do personagem Brene para futura integração ao Agropesca Jacaré.",
+  "authors": ["Agropesca Jacaré"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.agropescajacare.brene.BreneModule"
+    ],
+    "client": [
+      "com.agropescajacare.brene.client.BreneModuleClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
