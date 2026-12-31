@@ -1,0 +1,8 @@
+{
+  "entity.brene_module.brene": "Brene",
+  "block.brene_module.brene_chest": "Baú do Brene",
+  "container.brene_module.brene_chest": "Baú do Brene",
+  "item.brene_module.brene_spawn_egg": "Ovo de Invocação de Brene",
+  "message.brene_module.no_chest_nearby": "Nenhum Baú do Brene disponível encontrado por perto.",
+  "message.brene_module.linked": "Brene associado ao baú em (%s, %s, %s)."
+}
